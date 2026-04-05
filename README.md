@@ -24,3 +24,16 @@ Los valores pueden modificarse sin recompilar el programa.
 
 ```bash
 gcc main.c sensor.c alarm.c logger.c config.c -o monitor
+
+## ▶️ Ejecución
+./monitor
+
+## Output
+data.txt: registro de eventos
+Consola: valores y alertas
+
+## 🧪 Ejemplo de salida
+
+Temp: 45.00 | Pressure: 120.00  
+Temp: 80.00 | Pressure: 160.00  
+ALERTA! Valores fuera de rango
