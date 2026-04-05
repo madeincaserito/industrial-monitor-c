@@ -1,0 +1,3 @@
+monitor
+*.exe
+data.txt

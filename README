@@ -1,0 +1,40 @@
+# Industrial Monitor System (C)
+
+Sistema de monitoreo industrial simulado desarrollado en lenguaje C.
+
+## 🚀 Funcionalidades
+
+- Lectura simulada de sensores (temperatura y presión)
+- Detección de condiciones fuera de rango
+- Sistema de alertas
+- Registro de eventos en archivo con timestamp
+- Configuración externa mediante archivo
+
+## ⚙️ Configuración
+
+Archivo `config.txt`:
+
+TEMP_MAX=70  
+PRESSURE_MAX=150  
+
+## 🛠 Compilación
+
+gcc main.c sensor.c alarm.c logger.c config.c -o monitor
+
+## ▶️ Ejecución
+
+./monitor    (ctrl+c los finaliza)
+
+## 📂 Salida
+
+- `data.txt`: registro de eventos
+- Consola: alertas y valores
+
+## 🧠 Conceptos aplicados
+
+- Programación modular en C
+- Manejo de archivos
+- Parsing de texto
+- Separación de responsabilidades
+- Configuración dinámica
+

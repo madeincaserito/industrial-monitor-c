@@ -1,0 +1,11 @@
+Para ejecutar el codigo use linux debian 12.
+
+PASO 1: Abrir una terminal en el directorio de los archivos.
+Paso 2: Ejecutar el siguiente comando en la terminal:
+      gcc main.c alarm.c sensor.c logger.c -o monitor
+      
+->> Como entrada toma los archivos .c y como salida el compilado monitor
+Debe compilar sin errores.
+Paso 3:ejecutar monitor. Para ello tipear y ejecutar: ./monitor
+
+Nota: Debe empesar a mostrar una cadena de temperaturas y presiones en consola. Se detiene con Ctrl+c. a su ves la ejecucion entrega un .txt llamado data el cual contiene el datalogger de tem y presion con su respectiva marca temporal y alarma. 
